@@ -1,12 +1,12 @@
-# 🛒 E-commerce Data Analysis Project
+# E-commerce Data Analysis Project
 
-## 📌 Objective
+## Objective
 This project analyzes an e-commerce dataset to uncover key drivers of revenue, customer behavior, product performance, and delivery efficiency.  
 The goal is to generate actionable business insights to improve profitability and customer satisfaction.
 
 ---
 
-## 📊 Project Overview
+## Project Overview
 
 The analysis covers:
 
@@ -18,16 +18,16 @@ The analysis covers:
 
 ---
 
-## 🔍 Key Insights
+## Key Insights
 
-### 💰 Revenue Analysis
+### Revenue Analysis
 - Monthly sales do not show strong seasonality or consistent patterns  
 - Revenue remains stable with slight growth over time  
 - Revenue is distributed across multiple product categories  
 
 ---
 
-### 🛍️ Product & Profitability Analysis
+### Product & Profitability Analysis
 - High revenue does not always translate into high profit  
 - Categories like *bed_bath_table* and *health_beauty* show inefficiencies  
 - Categories such as *furniture_decor* and *computers_accessories* have strong profit margins  
@@ -35,27 +35,27 @@ The analysis covers:
 
 ---
 
-### 👥 Customer Analysis
+### Customer Analysis
 - Revenue is highly concentrated among a small percentage of customers  
 - Top 10% customers contribute a significant portion of total revenue  
 - Majority of customers contribute relatively low revenue  
 
 ---
 
-### 🌍 Geographical Analysis
+### Geographical Analysis
 - Customers are concentrated in a few key states: São Paulo, Rio de Janeiro, and Minas Gerais  
 - Major cities dominate the customer base  
 
 ---
 
-### 🚚 Delivery & Customer Satisfaction
+### Delivery & Customer Satisfaction
 - Most deliveries occur within 5–20 days  
 - Delays significantly reduce customer satisfaction  
 - On-time or early deliveries receive higher review scores  
 
 ---
 
-## 💡 Business Recommendations
+## Business Recommendations
 
 - Focus on high-margin product categories to maximize profitability  
 - Optimize cost structures in high-revenue but low-profit categories  
@@ -65,7 +65,7 @@ The analysis covers:
 
 ---
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - Python  
 - Pandas  
@@ -76,7 +76,7 @@ The analysis covers:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 ecommerce-data-analysis/
 │
 ├── README.md
@@ -87,7 +87,7 @@ ecommerce-data-analysis/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - Source: Olist Brazilian E-commerce Dataset (Kaggle)  
 - Includes:
@@ -99,7 +99,7 @@ ecommerce-data-analysis/
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - Build interactive dashboards using Power BI / Tableau  
 - Scale analysis using PySpark  
